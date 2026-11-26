@@ -1,0 +1,80 @@
+C++ Practice Programs
+🔹 Beginner Level
+
+Hello World Program
+Sum of Two Numbers
+Check Even or Odd
+Find Largest of Three Numbers
+Simple Calculator
+Swap Two Numbers
+Factorial of a Number
+Fibonacci Series
+Check Prime Number
+Reverse a Number
+
+🔹 Intermediate Level
+
+Palindrome Checker
+Armstrong Number
+Multiplication Table
+Count Digits in a Number
+Sum of Digits
+Number Guessing Game
+Simple Banking System
+Matrix Addition and Subtraction
+Bubble Sort / Selection Sort
+File Read/Write Operations
+
+🔹 Advanced Level
+
+Linked List Implementation
+Stack and Queue using Arrays
+Binary Search Tree Operations
+Inheritance and Polymorphism
+Operator Overloading
+Templates and STL (Vectors, Maps)
+Exception Handling
+File Encryption/Decryption
+Mini Project: Student Record System
+Tic-Tac-Toe Game
+
+Python Practice Programs
+🔹 Beginner Level
+
+Hello World
+Add Two Numbers
+Check Even or Odd
+Simple Calculator
+Factorial using Recursion
+Fibonacci Series
+Palindrome Checker
+Prime Number Check
+Reverse a String
+Count Vowels and Consonants
+
+🔹 Intermediate Level
+
+Multiplication Table
+Number Guessing Game
+File Read/Write
+List Operations (Sort, Search, Insert, Delete)
+Dictionary Manipulation
+Simple Login System
+Rock-Paper-Scissors Game
+Basic Web Scraper (using requests and BeautifulSoup)
+JSON File Handling
+Simple Chatbot
+
+🔹 Advanced Level
+
+Object-Oriented Programming (Classes and Inheritance)
+Decorators and Generators
+GUI App using Tkinter
+Data Visualization using matplotlib or seaborn
+Web App using Flask or Django
+REST API with Flask
+SQLite Database Integration
+Image Processing with OpenCV
+Machine Learning with scikit-learn
+Automation with selenium or pyautogui
+just wonna try pull merge
