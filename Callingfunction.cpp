@@ -3,7 +3,7 @@ using namespace std;
 
 // Function declaration
 void greet() {
-    cout << "Hello, Purnima!" << endl;
+    cout << "Hello, world!" << endl;
 }
 
 int main() {
